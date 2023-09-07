@@ -124,6 +124,7 @@ Metric used to evaluate models:
 | Best F1 score |    0.73    |
 | F1 score graph   | ![F1graph](https://github.com/skadi321/academic-ai/assets/31631877/c2b91f64-84ee-4829-8068-2c538808dace) |
 | Matrix of confusion (6) |  ![depth6](https://github.com/skadi321/academic-ai/assets/31631877/80b4a11b-e05b-4ac8-ba30-3d8139cf635d) |
+
 [Source code](https://github.com/skadi321/academic-ai/blob/main/Source%20Code/DecisionTree.py) 
 ### K-nearest Neighbours
 | Atribute  | Value |
@@ -133,6 +134,7 @@ Metric used to evaluate models:
 | Best F1 score |    0.67    |
 | F1 score graph   | ![susjedigraf](https://github.com/skadi321/academic-ai/assets/31631877/9b387214-47d9-484e-b984-e07e4881a3b2) |
 | Matrix of confusion (8) | ![confusion_matrix_n_neighbors_8](https://github.com/skadi321/academic-ai/assets/31631877/5d68816a-0f4a-4cb1-9cae-aa17e8f1d598)  |
+
 [Source code](https://github.com/skadi321/academic-ai/blob/main/Source%20Code/NearestNeghbour.py) 
 ### Neural Networks
 | Atribute  | Value |
@@ -142,6 +144,7 @@ Metric used to evaluate models:
 | Best F1 score |    0.75    |
 | F1 score graph   | ![F1graf](https://github.com/skadi321/academic-ai/assets/31631877/e131b706-41ba-42c3-b5b6-b92ad3790556) |
 | Matrix of confusion (2) |  ![nn2](https://github.com/skadi321/academic-ai/assets/31631877/5a76060f-74f2-477f-bf22-935c78836a13) |
+
 [Source code](https://github.com/skadi321/academic-ai/blob/main/Source%20Code/NeuralNetwork.py) 
 
 
