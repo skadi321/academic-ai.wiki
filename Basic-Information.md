@@ -1,4 +1,4 @@
-These are the contents of my undergraduate thesis(Croatian).
+These are the contents of my undergraduate thesis.
 
 # Application of machine learning techniques for academic success prediction
 ## Problem Formulation
